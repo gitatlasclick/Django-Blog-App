@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}وبلاگ من{% endblock %}</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        nav a {
+            color: white;
+            margin-left: 15px;
+            text-decoration: none;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .content {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(78, 78, 78, 0.1);
+        }
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #666;
+        }
+        .post {
+            border-bottom: 1px solid #ddd;
+            padding: 15px 0;
+        }
+        .post h2 {
+            color: #333;
+        }
+        .post-date {
+            color: #999;
+            font-size: 0.9em;
+        }
+        .btn {
+            background-color: #007bff;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 5px;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>📝 وبلاگ من</h1>
+        <nav>
+            <a href="/">خانه</a>
+            <a href="/posts/">لیست پست‌ها</a>
+            <a href="/about/">درباره من</a>
+        </nav>
+    </header>
+
+    <div class="content">
+        {% block content %}
+        <!-- محتوای صفحات اینجا قرار می‌گیره -->
+        {% endblock %}
+    </div>
+
+    <footer>
+        <p>© 2024 وبلاگ من - ساخته شده با جنگو ❤️</p>
+    </footer>
+</body>
+</html>
